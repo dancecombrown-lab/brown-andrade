@@ -100,6 +100,7 @@ h3 { font-weight: 800; }
 
 .lead { font-size: 1.15rem; color: var(--muted); max-width: 46ch; margin-top: 18px; }
 .sec--light .lead { color: var(--ink-muted); }
+.lead.lead--destaque { font-family: var(--font-display); font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(1.6rem, 5vw, 2.4rem); line-height: 1.05; color: var(--white); max-width: 30ch; }
 
 /* ---------- Botões ---------- */
 .btn {
